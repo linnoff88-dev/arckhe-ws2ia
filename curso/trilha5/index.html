@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHÉ-course" content="ws2ia">
@@ -45,11 +46,39 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/curso.css">
   <link rel="stylesheet" href="../../assets/learn.css">
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -125,7 +154,7 @@
           <rect x="30" y="176" width="176" height="44" rx="11" fill="#0c1f1c" stroke="#2dd4bf" stroke-width="2"/><text x="118" y="196" text-anchor="middle" fill="#99f6e4">1 · assistência</text><text x="118" y="212" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="400">só sugere</text>
           <rect x="222" y="140" width="176" height="44" rx="11" fill="#0c1f1c" stroke="#2dd4bf" stroke-width="2"/><text x="310" y="160" text-anchor="middle" fill="#99f6e4">2 · supervisionada</text><text x="310" y="176" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="400">aprova cada açêo</text>
           <rect x="414" y="104" width="176" height="44" rx="11" fill="#0c1f1c" stroke="#2dd4bf" stroke-width="2"/><text x="502" y="124" text-anchor="middle" fill="#99f6e4">3 · controlada</text><text x="502" y="140" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="400">passa por gates</text>
-          <rect x="606" y="68" width="176" height="44" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="694" y="88" text-anchor="middle" fill="#bfe6ff">4 · operacional</text><text x="694" y="104" text-anchor="middle" fill="#9ad6ff" font-size="11" font-weight="400">fluxo completo, com regras</text>
+          <rect x="606" y="68" width="176" height="44" rx="11" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="694" y="88" text-anchor="middle" fill="#bfe6ff">4 · operacional</text><text x="694" y="104" text-anchor="middle" fill="#9ad6ff" font-size="11" font-weight="400">fluxo completo, com regras</text>
         </g>
         <g filter="url(#t5h-glow)"><rect x="798" y="32" width="172" height="44" rx="11" fill="#2a0f16" stroke="#f87171" stroke-width="2"/></g>
         <text x="884" y="52" text-anchor="middle" fill="#fca5a5" font-family="Inter,sans-serif" font-size="12.5" font-weight="600">5 · crítica</text>

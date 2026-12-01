@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHÉ-course" content="ws2ia">
@@ -45,11 +46,39 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/curso.css">
   <link rel="stylesheet" href="../../assets/learn.css">
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -326,7 +355,7 @@
               <rect x="456" y="114" width="200" height="48" rx="11" fill="#0c1f1c" stroke="#2dd4bf" stroke-width="2"/>
               <text x="556" y="136" text-anchor="middle" fill="#99f6e4">3 · controlada</text>
               <text x="556" y="154" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="400">controle: quality gates</text>
-              <rect x="672" y="78" width="200" height="48" rx="11" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/>
+              <rect x="672" y="78" width="200" height="48" rx="11" fill="#0e1b26" stroke="#697B93" stroke-width="2"/>
               <text x="772" y="100" text-anchor="middle" fill="#bfe6ff">4 · operacional limitada</text>
               <text x="772" y="118" text-anchor="middle" fill="#9ad6ff" font-size="11" font-weight="400">controle: rules + sandbox + auditoria</text>
             </g>
